@@ -8,18 +8,18 @@ import {RiCloseLargeLine} from "react-icons/ri";
 import CustomLink from "../../../components/custom-link/CustomLink";
 
 // --- Types
-type HeaderNavBarProps = {
+type NavbarProps = {
   toggleBurger: boolean;
   handleNavBarClose: (e: React.MouseEvent<HTMLElement>) => void;
   handleClose: () => void;
 };
 
-// --- Header NavBar (Main Component)
-const HeaderNavBar = ({
+// --- Navbar (Main Component)
+const Navbar = ({
   toggleBurger,
   handleNavBarClose,
   handleClose,
-}: HeaderNavBarProps) => {
+}: NavbarProps) => {
   // --- Return JSX
   return (
     <nav
@@ -43,25 +43,25 @@ const HeaderNavBar = ({
         <CustomLink
           to="/"
           text="Home"
-          className="border-r border-green-600 lg:rounded-tl-md lg:rounded-bl-md"
+          className="border-b lg:border-r border-amber-500 lg:rounded-tl-md lg:rounded-bl-md"
           onClick={handleClose}
         />
         <CustomLink
           to="products"
           text="Electronics & Mobiles"
-          className="border-r border-green-600"
+          className="border-b lg:border-r border-amber-500"
           onClick={handleClose}
         />
         <CustomLink
           to="kitchen"
           text="Home & Kitchen"
-          className="border-r border-green-600"
+          className="border-b lg:border-r border-amber-500"
           onClick={handleClose}
         />
         <CustomLink
           to="men"
           text="Men's"
-          className="border-r border-green-600"
+          className="border-b lg:border-r border-amber-500"
           onClick={handleClose}
         />
         <CustomLink
@@ -75,4 +75,4 @@ const HeaderNavBar = ({
   );
 };
 
-export default HeaderNavBar;
+export default Navbar;
